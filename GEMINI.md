@@ -15,4 +15,18 @@
 - Store and track project status in GEMINI.md
 - Always test using pytest
 
+## Architecture
+- **Pattern:** Ports & Adapters (Hexagonal Architecture)
+- **Core:** `src/emulator/` contains the pure hardware logic (Domain), independent of any UI or I/O.
+- **Adapters:** 
+    - `src/tui/`: Textual-based terminal interface for visual learning.
+    - `tests/`: Pytest suite for logical verification.
+- **Bus-Centric:** All components connect via a central `Bus` to simulate physical hardware communication.
+
 ## Project Status
+- [x] Initialized `.gitignore` with Python/Environment defaults.
+- [x] Established Diátaxis documentation structure in `docs/`.
+- [x] Defined and created `src/` directory structure for Ports & Adapters architecture.
+- [ ] Implement core `Bus` logic.
+- [ ] Implement basic 8-bit `Register`.
+- [ ] Create initial `Textual` dashboard.
